@@ -276,6 +276,6 @@ Windows (Task Scheduler) · Linux / Raspberry Pi (systemd) · macOS (LaunchAgent
 
 ## 📄 Ліцензія
 
-Вкажи ліцензію (наприклад, MIT) і додай файл `LICENSE`.
+Apache-2.0 license
 
 ---
